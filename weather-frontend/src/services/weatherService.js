@@ -1,5 +1,5 @@
 
-const API_BASE_URL = '/api/weather';
+const API_BASE_URL = `${import.meta.env.VITE_API_BASE_URL || ''}/api/weather`;
 
 export const getWeatherByCity = async (city) => {
   try {
